@@ -1,0 +1,40 @@
+version: "3.9"
+
+# NOTE on env vars: the ${VAR:-default} values below are filled in by
+# docker-compose from your SHELL environment or from a ".env" file placed
+# in this SAME folder as this docker-compose.yml (docker-compose auto-loads
+# that one specific file for variable substitution). backend/.env is NOT
+# read when running via Docker - the container only gets what's listed
+# under "environment:" here. If AI_PROVIDER keeps resolving to "anthropic"
+# even though you set gemini somewhere, it's almost always because the
+# root-level .env (next to this file) is missing or misnamed.
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    environment:
+      PORT: 4000
+      FRONTEND_ORIGIN: http://localhost:3000
+      AI_PROVIDER: ${AI_PROVIDER:-anthropic}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-sonnet-4-6}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      BATCH_SIZE: ${BATCH_SIZE:-15}
+      MAX_RETRIES: ${MAX_RETRIES:-3}
+      RETRY_BASE_DELAY_MS: ${RETRY_BASE_DELAY_MS:-800}
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:4000
+    depends_on:
+      - backend
+    restart: unless-stopped

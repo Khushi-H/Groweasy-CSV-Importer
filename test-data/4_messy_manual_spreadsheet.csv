@@ -1,0 +1,11 @@
+Full Name,E-mail,Mobile No,Alt Phone,Notes,Company Name,Location,Date Added
+Ümit Çelik,umit.celik@example.com,9090909001,,Regular inquiry about pricing,Celik Traders,Istanbul Branch Office,13/05/2026
+प्रिया शर्मा,priya.sharma@example.com,9090909002,9090909099,"Also reachable at priya.alt@example.com, prefers evening calls",Sharma Textiles,Surat,May 14 2026
+No Contact Person,,,,Walked into office but left no details,,Ahmedabad,15-05-2026
+Only Phone Guy,,9090909003,,Called from an unknown number - no email given,Freelancer,Rajkot,2026/05/16
+Only Email Person,onlyemail@example.com,,,Filled a form with just an email address,Startup Labs,Remote,2026-05-17T00:00:00Z
+Multi Contact Test,first@example.com,9090909004,9090909005,"Second email: second@example.com, second mobile: 9090909005, call after 6pm",Multi Corp,Vadodara,18 May 2026
+Blank Row Test,,,,,,,,
+Weird Date Person,weirddate@example.com,9090909006,,Testing an unparseable date on purpose,Edge Case Inc,Nowhere,not-a-real-date
+Empty Notes Person,emptynotes@example.com,9090909007,,,Quiet Co,Mumbai,2026-05-19
+Duplicate Email Format,dup@example.com;dup2@example.com,9090909008,,Two emails separated by semicolon in same field,Dup Corp,Delhi,2026-05-20

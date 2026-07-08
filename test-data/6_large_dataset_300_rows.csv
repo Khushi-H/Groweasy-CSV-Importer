@@ -1,0 +1,301 @@
+created_at,name,email,country_code,mobile_without_country_code,company,city,state,country,lead_owner,crm_status,crm_note,data_source,possession_time,description
+2026-06-01 08:00:00,Rohan Mehta,,,,Sharma Textiles,Ahmedabad,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 1,,,Bulk test lead #1 for Eden Park
+2026-06-02 09:07:00,Arjun Mehta,arjun.mehta1@example.com,91,9000000001,Tech Solutions,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 2,,,Bulk test lead #2 for Sarjapur Plots
+2026-06-03 10:14:00,Vivaan Sharma,vivaan.sharma2@example.com,91,9000000002,Enterprise Corp,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 3,,,Bulk test lead #3 for Unknown Campaign X
+2026-06-04 11:21:00,Sara Sharma,sara.sharma3@example.com,91,9000000003,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 4,,,Bulk test lead #4 for Sarjapur Plots
+2026-06-05 12:28:00,Krishna Deshmukh,krishna.deshmukh4@example.com,91,9000000004,Sharma Textiles,Vadodara,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 5,,,Bulk test lead #5 for Eden Park
+2026-06-06 13:35:00,Neha Joshi,neha.joshi5@example.com,91,9000000005,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 6,,,Bulk test lead #6 for Eden Park
+2026-06-07 14:42:00,Sneha Kapoor,sneha.kapoor6@example.com,91,9000000006,Tech Solutions,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 7,,,Bulk test lead #7 for Meridian Tower
+2026-06-08 15:49:00,Diya Malhotra,diya.malhotra7@example.com,91,9000000007,Sharma Textiles,Vadodara,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 8,,,Bulk test lead #8 for Sarjapur Plots
+2026-06-09 16:56:00,Saanvi Mehta,saanvi.mehta8@example.com,91,9000000008,Tech Solutions,Chennai,Tamil Nadu,India,test@gmail.com,,Auto-generated test row 9,,,Bulk test lead #9 for Varah Swamy
+2026-06-10 17:03:00,Meera Bansal,meera.bansal9@example.com,91,9000000009,Celik Traders,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 10,,,Bulk test lead #10 for Meridian Tower
+2026-06-11 08:10:00,Vivaan Nair,vivaan.nair10@example.com,91,9000000010,Tech Solutions,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 11,,,Bulk test lead #11 for Meridian Tower
+2026-06-12 09:17:00,Myra Rao,,91,9000000011,,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 12,,,Bulk test lead #12 for Eden Park
+2026-06-13 10:24:00,Diya Malhotra,diya.malhotra12@example.com,91,9000000012,,Pune,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 13,,,Bulk test lead #13 for Meridian Tower
+2026-06-14 11:31:00,Sara Shah,sara.shah13@example.com,,,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 14,,,Bulk test lead #14 for Sarjapur Plots
+2026-06-15 12:38:00,Myra Rao,myra.rao14@example.com,91,9000000014,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 15,,,Bulk test lead #15 for Meridian Tower
+2026-06-16 13:45:00,Krishna Verma,krishna.verma15@example.com,91,9000000015,Freelancer,Hyderabad,Telangana,India,test@gmail.com,BAD_LEAD,Auto-generated test row 16,,,Bulk test lead #16 for Meridian Tower
+2026-06-17 14:52:00,Ayaan Kulkarni,ayaan.kulkarni16@example.com,91,9000000016,Enterprise Corp,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 17,,,Bulk test lead #17 for Sarjapur Plots
+2026-06-18 15:59:00,Aarohi Deshmukh,aarohi.deshmukh17@example.com,91,9000000017,Sharma Textiles,Bangalore,Karnataka,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 18,,,Bulk test lead #18 for Eden Park
+2026-06-19 16:06:00,Pooja Oza,pooja.oza18@example.com,91,9000000018,Sharma Textiles,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 19,,,Bulk test lead #19 for Sarjapur Plots
+2026-06-20 17:13:00,Aarohi Kulkarni,aarohi.kulkarni19@example.com,91,9000000019,Multi Corp,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 20,,,Bulk test lead #20 for Eden Park
+2026-06-21 08:20:00,Riya Solanki,riya.solanki20@example.com,91,9000000020,GrowEasy,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 21,,,Bulk test lead #21 for Eden Park
+2026-06-22 09:27:00,Rohan Shah,rohan.shah21@example.com,91,9000000021,Celik Traders,Chennai,Tamil Nadu,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 22,,,Bulk test lead #22 for Sarjapur Plots
+2026-06-23 10:34:00,Myra Bansal,,91,9000000022,Dup Corp,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 23,,,Bulk test lead #23 for Unknown Campaign X
+2026-06-24 11:41:00,Kavya Sharma,,,,,Mumbai,Maharashtra,India,test@gmail.com,,Auto-generated test row 24,,,Bulk test lead #24 for Varah Swamy
+2026-06-25 12:48:00,Sneha Kapoor,sneha.kapoor24@example.com,91,9000000024,Sharma Textiles,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 25,,,Bulk test lead #25 for Eden Park
+2026-06-26 13:55:00,Anika Sharma,anika.sharma25@example.com,91,9000000025,Dup Corp,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 26,,,Bulk test lead #26 for Unknown Campaign X
+2026-06-27 14:02:00,Dhruv Mehta,dhruv.mehta26@example.com,,,,Delhi,Delhi,India,test@gmail.com,,Auto-generated test row 27,,,Bulk test lead #27 for Unknown Campaign X
+2026-06-28 15:09:00,Ayaan Patel,ayaan.patel27@example.com,91,9000000027,Startup Inc,Hyderabad,Telangana,India,test@gmail.com,,Auto-generated test row 28,,,Bulk test lead #28 for Unknown Campaign X
+2026-06-01 16:16:00,Dhruv Sharma,dhruv.sharma28@example.com,91,9000000028,Multi Corp,Vadodara,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 29,,,Bulk test lead #29 for Meridian Tower
+2026-06-02 17:23:00,Vihaan Malhotra,vihaan.malhotra29@example.com,91,9000000029,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 30,,,Bulk test lead #30 for Eden Park
+2026-06-03 08:30:00,Aarohi Kulkarni,aarohi.kulkarni30@example.com,91,9000000030,Tech Solutions,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 31,,,Bulk test lead #31 for Meridian Tower
+2026-06-04 09:37:00,Sneha Oza,sneha.oza31@example.com,91,9000000031,Startup Inc,Bangalore,Karnataka,India,test@gmail.com,SALE_DONE,Auto-generated test row 32,,,Bulk test lead #32 for Unknown Campaign X
+2026-06-05 10:44:00,Reyansh Rao,reyansh.rao32@example.com,91,9000000032,Celik Traders,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 33,,,Bulk test lead #33 for Eden Park
+2026-06-06 11:51:00,Dhruv Oza,,91,9000000033,Sharma Textiles,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 34,,,Bulk test lead #34 for Varah Swamy
+2026-06-07 12:58:00,Anika Trivedi,anika.trivedi34@example.com,91,9000000034,Tech Solutions,Surat,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 35,,,Bulk test lead #35 for Eden Park
+2026-06-08 13:05:00,Aditya Kapoor,aditya.kapoor35@example.com,91,9000000035,Celik Traders,Ahmedabad,Gujarat,India,test@gmail.com,,Auto-generated test row 36,,,Bulk test lead #36 for Eden Park
+2026-06-09 14:12:00,Navya Nair,navya.nair36@example.com,91,9000000036,Tech Solutions,Ahmedabad,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 37,,,Bulk test lead #37 for Eden Park
+2026-06-10 15:19:00,Aditya Verma,aditya.verma37@example.com,91,9000000037,Tech Solutions,Hyderabad,Telangana,India,test@gmail.com,,Auto-generated test row 38,,,Bulk test lead #38 for Eden Park
+2026-06-11 16:26:00,Ishaan Solanki,ishaan.solanki38@example.com,91,9000000038,Dup Corp,Pune,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 39,,,Bulk test lead #39 for Unknown Campaign X
+2026-06-12 17:33:00,Navya Solanki,navya.solanki39@example.com,,,Quiet Co,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 40,,,Bulk test lead #40 for Eden Park
+2026-06-13 08:40:00,Vihaan Mehta,vihaan.mehta40@example.com,91,9000000040,Multi Corp,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 41,,,Bulk test lead #41 for Sarjapur Plots
+2026-06-14 09:47:00,Anika Verma,anika.verma41@example.com,91,9000000041,GrowEasy,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 42,,,Bulk test lead #42 for Varah Swamy
+2026-06-15 10:54:00,Arjun Mehta,arjun.mehta42@example.com,91,9000000042,Enterprise Corp,Pune,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 43,,,Bulk test lead #43 for Unknown Campaign X
+2026-06-16 11:01:00,Anika Patel,anika.patel43@example.com,91,9000000043,Startup Inc,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 44,,,Bulk test lead #44 for Sarjapur Plots
+2026-06-17 12:08:00,Krishna Gupta,,91,9000000044,Dup Corp,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 45,,,Bulk test lead #45 for Meridian Tower
+2026-06-18 13:15:00,Rohan Oza,rohan.oza45@example.com,91,9000000045,Tech Solutions,Ahmedabad,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 46,,,Bulk test lead #46 for Eden Park
+2026-06-19 14:22:00,Aadhya Solanki,,,,Enterprise Corp,Surat,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 47,,,Bulk test lead #47 for Meridian Tower
+2026-06-20 15:29:00,Reyansh Bhatt,reyansh.bhatt47@example.com,91,9000000047,Freelancer,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 48,,,Bulk test lead #48 for Sarjapur Plots
+2026-06-21 16:36:00,Kabir Joshi,kabir.joshi48@example.com,91,9000000048,,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 49,,,Bulk test lead #49 for Eden Park
+2026-06-22 17:43:00,Ayaan Reddy,ayaan.reddy49@example.com,91,9000000049,GrowEasy,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 50,,,Bulk test lead #50 for Unknown Campaign X
+2026-06-23 08:50:00,Vivaan Kapoor,vivaan.kapoor50@example.com,91,9000000050,GrowEasy,Ahmedabad,Gujarat,India,test@gmail.com,,Auto-generated test row 51,,,Bulk test lead #51 for Sarjapur Plots
+2026-06-24 09:57:00,Riya Trivedi,riya.trivedi51@example.com,91,9000000051,GrowEasy,Bangalore,Karnataka,India,test@gmail.com,,Auto-generated test row 52,,,Bulk test lead #52 for Meridian Tower
+2026-06-25 10:04:00,Kavya Shah,kavya.shah52@example.com,,,Celik Traders,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 53,,,Bulk test lead #53 for Eden Park
+2026-06-26 11:11:00,Myra Mehta,myra.mehta53@example.com,91,9000000053,Enterprise Corp,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 54,,,Bulk test lead #54 for Unknown Campaign X
+2026-06-27 12:18:00,Vivaan Bansal,vivaan.bansal54@example.com,91,9000000054,Freelancer,Mumbai,Maharashtra,India,test@gmail.com,,Auto-generated test row 55,,,Bulk test lead #55 for Unknown Campaign X
+2026-06-28 13:25:00,Riya Kapoor,,91,9000000055,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 56,,,Bulk test lead #56 for Eden Park
+2026-06-01 14:32:00,Ishaan Bhatt,ishaan.bhatt56@example.com,91,9000000056,,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 57,,,Bulk test lead #57 for Sarjapur Plots
+2026-06-02 15:39:00,Ananya Gupta,ananya.gupta57@example.com,91,9000000057,Quiet Co,Ahmedabad,Gujarat,India,test@gmail.com,,Auto-generated test row 58,,,Bulk test lead #58 for Unknown Campaign X
+2026-06-03 16:46:00,Vihaan Gupta,vihaan.gupta58@example.com,91,9000000058,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 59,,,Bulk test lead #59 for Varah Swamy
+2026-06-04 17:53:00,Arjun Malhotra,arjun.malhotra59@example.com,91,9000000059,Enterprise Corp,Mumbai,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 60,,,Bulk test lead #60 for Varah Swamy
+2026-06-05 08:00:00,Reyansh Deshmukh,reyansh.deshmukh60@example.com,91,9000000060,Sharma Textiles,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 61,,,Bulk test lead #61 for Unknown Campaign X
+2026-06-06 09:07:00,Aarav Oza,aarav.oza61@example.com,91,9000000061,,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 62,,,Bulk test lead #62 for Eden Park
+2026-06-07 10:14:00,Ishaan Mehta,ishaan.mehta62@example.com,91,9000000062,Dup Corp,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 63,,,Bulk test lead #63 for Varah Swamy
+2026-06-08 11:21:00,Kabir Bansal,kabir.bansal63@example.com,91,9000000063,Multi Corp,Pune,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 64,,,Bulk test lead #64 for Varah Swamy
+2026-06-09 12:28:00,Riya Solanki,riya.solanki64@example.com,91,9000000064,GrowEasy,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 65,,,Bulk test lead #65 for Sarjapur Plots
+2026-06-10 13:35:00,Meera Rao,meera.rao65@example.com,,,GrowEasy,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 66,,,Bulk test lead #66 for Eden Park
+2026-06-11 14:42:00,Rohan Rao,,91,9000000066,Quiet Co,Bangalore,Karnataka,India,test@gmail.com,,Auto-generated test row 67,,,Bulk test lead #67 for Sarjapur Plots
+2026-06-12 15:49:00,Saanvi Sharma,saanvi.sharma67@example.com,91,9000000067,Tech Solutions,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 68,,,Bulk test lead #68 for Unknown Campaign X
+2026-06-13 16:56:00,Vivaan Malhotra,vivaan.malhotra68@example.com,91,9000000068,Dup Corp,Vadodara,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 69,,,Bulk test lead #69 for Sarjapur Plots
+2026-06-14 17:03:00,Arjun Verma,,,,Multi Corp,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 70,,,Bulk test lead #70 for Varah Swamy
+2026-06-15 08:10:00,Ayaan Nair,ayaan.nair70@example.com,91,9000000070,Multi Corp,Mumbai,Maharashtra,India,test@gmail.com,,Auto-generated test row 71,,,Bulk test lead #71 for Sarjapur Plots
+2026-06-16 09:17:00,Sara Patel,sara.patel71@example.com,91,9000000071,Startup Inc,Pune,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 72,,,Bulk test lead #72 for Sarjapur Plots
+2026-06-17 10:24:00,Aarav Shah,aarav.shah72@example.com,91,9000000072,Freelancer,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 73,,,Bulk test lead #73 for Varah Swamy
+2026-06-18 11:31:00,Reyansh Mehta,reyansh.mehta73@example.com,91,9000000073,GrowEasy,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 74,,,Bulk test lead #74 for Eden Park
+2026-06-19 12:38:00,Ayaan Deshmukh,ayaan.deshmukh74@example.com,91,9000000074,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 75,,,Bulk test lead #75 for Eden Park
+2026-06-20 13:45:00,Aarav Iyer,aarav.iyer75@example.com,91,9000000075,Multi Corp,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 76,,,Bulk test lead #76 for Meridian Tower
+2026-06-21 14:52:00,Sneha Rao,sneha.rao76@example.com,91,9000000076,,Hyderabad,Telangana,India,test@gmail.com,,Auto-generated test row 77,,,Bulk test lead #77 for Sarjapur Plots
+2026-06-22 15:59:00,Karan Oza,,91,9000000077,GrowEasy,Hyderabad,Telangana,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 78,,,Bulk test lead #78 for Varah Swamy
+2026-06-23 16:06:00,Reyansh Kulkarni,reyansh.kulkarni78@example.com,,,GrowEasy,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 79,,,Bulk test lead #79 for Unknown Campaign X
+2026-06-24 17:13:00,Aadhya Malhotra,aadhya.malhotra79@example.com,91,9000000079,Freelancer,Hyderabad,Telangana,India,test@gmail.com,,Auto-generated test row 80,,,Bulk test lead #80 for Unknown Campaign X
+2026-06-25 08:20:00,Vihaan Bhatt,vihaan.bhatt80@example.com,91,9000000080,Enterprise Corp,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 81,,,Bulk test lead #81 for Meridian Tower
+2026-06-26 09:27:00,Neha Joshi,neha.joshi81@example.com,91,9000000081,Dup Corp,Ahmedabad,Gujarat,India,test@gmail.com,,Auto-generated test row 82,,,Bulk test lead #82 for Eden Park
+2026-06-27 10:34:00,Diya Joshi,diya.joshi82@example.com,91,9000000082,,Mumbai,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 83,,,Bulk test lead #83 for Unknown Campaign X
+2026-06-28 11:41:00,Ananya Mehta,ananya.mehta83@example.com,91,9000000083,Dup Corp,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 84,,,Bulk test lead #84 for Sarjapur Plots
+2026-06-01 12:48:00,Ananya Bhatt,ananya.bhatt84@example.com,91,9000000084,Dup Corp,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 85,,,Bulk test lead #85 for Eden Park
+2026-06-02 13:55:00,Aadhya Bhatt,aadhya.bhatt85@example.com,91,9000000085,Celik Traders,Bangalore,Karnataka,India,test@gmail.com,,Auto-generated test row 86,,,Bulk test lead #86 for Varah Swamy
+2026-06-03 14:02:00,Myra Oza,myra.oza86@example.com,91,9000000086,Sharma Textiles,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 87,,,Bulk test lead #87 for Eden Park
+2026-06-04 15:09:00,Aadhya Kulkarni,aadhya.kulkarni87@example.com,91,9000000087,,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 88,,,Bulk test lead #88 for Sarjapur Plots
+2026-06-05 16:16:00,Anika Deshmukh,,91,9000000088,Dup Corp,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 89,,,Bulk test lead #89 for Eden Park
+2026-06-06 17:23:00,Karan Gupta,karan.gupta89@example.com,91,9000000089,Dup Corp,Delhi,Delhi,India,test@gmail.com,,Auto-generated test row 90,,,Bulk test lead #90 for Varah Swamy
+2026-06-07 08:30:00,Aditya Nair,aditya.nair90@example.com,91,9000000090,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 91,,,Bulk test lead #91 for Eden Park
+2026-06-08 09:37:00,Aarav Verma,aarav.verma91@example.com,,,Quiet Co,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 92,,,Bulk test lead #92 for Meridian Tower
+2026-06-09 10:44:00,Anika Joshi,,,,Enterprise Corp,Vadodara,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 93,,,Bulk test lead #93 for Sarjapur Plots
+2026-06-10 11:51:00,Myra Nair,myra.nair93@example.com,91,9000000093,,Bangalore,Karnataka,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 94,,,Bulk test lead #94 for Meridian Tower
+2026-06-11 12:58:00,Sneha Joshi,sneha.joshi94@example.com,91,9000000094,Startup Inc,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 95,,,Bulk test lead #95 for Sarjapur Plots
+2026-06-12 13:05:00,Vivaan Oza,vivaan.oza95@example.com,91,9000000095,Tech Solutions,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 96,,,Bulk test lead #96 for Eden Park
+2026-06-13 14:12:00,Arjun Deshmukh,arjun.deshmukh96@example.com,91,9000000096,Dup Corp,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 97,,,Bulk test lead #97 for Varah Swamy
+2026-06-14 15:19:00,Sneha Deshmukh,sneha.deshmukh97@example.com,91,9000000097,Dup Corp,Vadodara,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 98,,,Bulk test lead #98 for Unknown Campaign X
+2026-06-15 16:26:00,Anika Shah,anika.shah98@example.com,91,9000000098,Quiet Co,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 99,,,Bulk test lead #99 for Eden Park
+2026-06-16 17:33:00,Meera Rao,,91,9000000099,Quiet Co,Rajkot,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 100,,,Bulk test lead #100 for Varah Swamy
+2026-06-17 08:40:00,Anika Gupta,anika.gupta100@example.com,91,9000000100,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 101,,,Bulk test lead #101 for Varah Swamy
+2026-06-18 09:47:00,Ananya Oza,ananya.oza101@example.com,91,9000000101,Startup Inc,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 102,,,Bulk test lead #102 for Eden Park
+2026-06-19 10:54:00,Myra Patel,myra.patel102@example.com,91,9000000102,Tech Solutions,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 103,,,Bulk test lead #103 for Sarjapur Plots
+2026-06-20 11:01:00,Ananya Oza,ananya.oza103@example.com,91,9000000103,Freelancer,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 104,,,Bulk test lead #104 for Eden Park
+2026-06-21 12:08:00,Meera Joshi,meera.joshi104@example.com,,,Celik Traders,Chennai,Tamil Nadu,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 105,,,Bulk test lead #105 for Unknown Campaign X
+2026-06-22 13:15:00,Myra Solanki,myra.solanki105@example.com,91,9000000105,Multi Corp,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 106,,,Bulk test lead #106 for Sarjapur Plots
+2026-06-23 14:22:00,Kavya Joshi,kavya.joshi106@example.com,91,9000000106,Dup Corp,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 107,,,Bulk test lead #107 for Eden Park
+2026-06-24 15:29:00,Kiara Nair,kiara.nair107@example.com,91,9000000107,Freelancer,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 108,,,Bulk test lead #108 for Meridian Tower
+2026-06-25 16:36:00,Myra Kapoor,myra.kapoor108@example.com,91,9000000108,Startup Inc,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 109,,,Bulk test lead #109 for Eden Park
+2026-06-26 17:43:00,Sara Oza,sara.oza109@example.com,91,9000000109,Freelancer,Ahmedabad,Gujarat,India,test@gmail.com,,Auto-generated test row 110,,,Bulk test lead #110 for Unknown Campaign X
+2026-06-27 08:50:00,Karan Sharma,,91,9000000110,,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 111,,,Bulk test lead #111 for Eden Park
+2026-06-28 09:57:00,Kavya Deshmukh,kavya.deshmukh111@example.com,91,9000000111,GrowEasy,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 112,,,Bulk test lead #112 for Sarjapur Plots
+2026-06-01 10:04:00,Ananya Iyer,ananya.iyer112@example.com,91,9000000112,Multi Corp,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 113,,,Bulk test lead #113 for Sarjapur Plots
+2026-06-02 11:11:00,Ishaan Joshi,ishaan.joshi113@example.com,91,9000000113,Tech Solutions,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 114,,,Bulk test lead #114 for Meridian Tower
+2026-06-03 12:18:00,Pooja Oza,pooja.oza114@example.com,91,9000000114,Multi Corp,Ahmedabad,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 115,,,Bulk test lead #115 for Meridian Tower
+2026-06-04 13:25:00,Sneha Verma,,,,Enterprise Corp,Ahmedabad,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 116,,,Bulk test lead #116 for Meridian Tower
+2026-06-05 14:32:00,Sara Patel,sara.patel116@example.com,91,9000000116,Startup Inc,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 117,,,Bulk test lead #117 for Meridian Tower
+2026-06-06 15:39:00,Navya Iyer,navya.iyer117@example.com,,,Sharma Textiles,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 118,,,Bulk test lead #118 for Eden Park
+2026-06-07 16:46:00,Sara Bansal,sara.bansal118@example.com,91,9000000118,Startup Inc,Mumbai,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 119,,,Bulk test lead #119 for Meridian Tower
+2026-06-08 17:53:00,Navya Sharma,navya.sharma119@example.com,91,9000000119,Celik Traders,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 120,,,Bulk test lead #120 for Sarjapur Plots
+2026-06-09 08:00:00,Neha Iyer,neha.iyer120@example.com,91,9000000120,Celik Traders,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 121,,,Bulk test lead #121 for Meridian Tower
+2026-06-10 09:07:00,Neha Reddy,,91,9000000121,Tech Solutions,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 122,,,Bulk test lead #122 for Meridian Tower
+2026-06-11 10:14:00,Diya Oza,diya.oza122@example.com,91,9000000122,,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 123,,,Bulk test lead #123 for Meridian Tower
+2026-06-12 11:21:00,Riya Kapoor,riya.kapoor123@example.com,91,9000000123,Freelancer,Ahmedabad,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 124,,,Bulk test lead #124 for Meridian Tower
+2026-06-13 12:28:00,Aadhya Malhotra,aadhya.malhotra124@example.com,91,9000000124,Startup Inc,Surat,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 125,,,Bulk test lead #125 for Eden Park
+2026-06-14 13:35:00,Pooja Trivedi,pooja.trivedi125@example.com,91,9000000125,Celik Traders,Delhi,Delhi,India,test@gmail.com,,Auto-generated test row 126,,,Bulk test lead #126 for Sarjapur Plots
+2026-06-15 14:42:00,Anika Joshi,anika.joshi126@example.com,91,9000000126,Sharma Textiles,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 127,,,Bulk test lead #127 for Eden Park
+2026-06-16 15:49:00,Meera Gupta,meera.gupta127@example.com,91,9000000127,Quiet Co,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 128,,,Bulk test lead #128 for Sarjapur Plots
+2026-06-17 16:56:00,Navya Bansal,navya.bansal128@example.com,91,9000000128,Multi Corp,Chennai,Tamil Nadu,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 129,,,Bulk test lead #129 for Sarjapur Plots
+2026-06-18 17:03:00,Kavya Kapoor,kavya.kapoor129@example.com,91,9000000129,Quiet Co,Bangalore,Karnataka,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 130,,,Bulk test lead #130 for Varah Swamy
+2026-06-19 08:10:00,Arjun Rao,arjun.rao130@example.com,,,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,,Auto-generated test row 131,,,Bulk test lead #131 for Varah Swamy
+2026-06-20 09:17:00,Saanvi Sharma,saanvi.sharma131@example.com,91,9000000131,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 132,,,Bulk test lead #132 for Eden Park
+2026-06-21 10:24:00,Pooja Joshi,,91,9000000132,Dup Corp,Surat,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 133,,,Bulk test lead #133 for Sarjapur Plots
+2026-06-22 11:31:00,Rohan Solanki,rohan.solanki133@example.com,91,9000000133,GrowEasy,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 134,,,Bulk test lead #134 for Varah Swamy
+2026-06-23 12:38:00,Krishna Bhatt,krishna.bhatt134@example.com,91,9000000134,Sharma Textiles,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 135,,,Bulk test lead #135 for Varah Swamy
+2026-06-24 13:45:00,Kiara Oza,kiara.oza135@example.com,91,9000000135,Multi Corp,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 136,,,Bulk test lead #136 for Unknown Campaign X
+2026-06-25 14:52:00,Ananya Malhotra,ananya.malhotra136@example.com,91,9000000136,Sharma Textiles,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 137,,,Bulk test lead #137 for Varah Swamy
+2026-06-26 15:59:00,Krishna Mehta,krishna.mehta137@example.com,91,9000000137,Multi Corp,Pune,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 138,,,Bulk test lead #138 for Unknown Campaign X
+2026-06-27 16:06:00,Sneha Shah,,,,Enterprise Corp,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 139,,,Bulk test lead #139 for Varah Swamy
+2026-06-28 17:13:00,Pooja Kulkarni,pooja.kulkarni139@example.com,91,9000000139,Celik Traders,Rajkot,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 140,,,Bulk test lead #140 for Meridian Tower
+2026-06-01 08:20:00,Meera Iyer,meera.iyer140@example.com,91,9000000140,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 141,,,Bulk test lead #141 for Eden Park
+2026-06-02 09:27:00,Kabir Sharma,kabir.sharma141@example.com,91,9000000141,Startup Inc,Rajkot,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 142,,,Bulk test lead #142 for Meridian Tower
+2026-06-03 10:34:00,Vivaan Oza,vivaan.oza142@example.com,91,9000000142,Startup Inc,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 143,,,Bulk test lead #143 for Meridian Tower
+2026-06-04 11:41:00,Kavya Sharma,,91,9000000143,Sharma Textiles,Vadodara,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 144,,,Bulk test lead #144 for Sarjapur Plots
+2026-06-05 12:48:00,Anika Kapoor,anika.kapoor144@example.com,91,9000000144,GrowEasy,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 145,,,Bulk test lead #145 for Sarjapur Plots
+2026-06-06 13:55:00,Vihaan Gupta,vihaan.gupta145@example.com,91,9000000145,Quiet Co,Chennai,Tamil Nadu,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 146,,,Bulk test lead #146 for Unknown Campaign X
+2026-06-07 14:02:00,Rohan Verma,rohan.verma146@example.com,91,9000000146,Startup Inc,Bangalore,Karnataka,India,test@gmail.com,,Auto-generated test row 147,,,Bulk test lead #147 for Varah Swamy
+2026-06-08 15:09:00,Aditya Nair,aditya.nair147@example.com,91,9000000147,Dup Corp,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 148,,,Bulk test lead #148 for Unknown Campaign X
+2026-06-09 16:16:00,Sara Bansal,sara.bansal148@example.com,91,9000000148,Dup Corp,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 149,,,Bulk test lead #149 for Sarjapur Plots
+2026-06-10 17:23:00,Dhruv Deshmukh,dhruv.deshmukh149@example.com,91,9000000149,Celik Traders,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 150,,,Bulk test lead #150 for Varah Swamy
+2026-06-11 08:30:00,Navya Bansal,navya.bansal150@example.com,91,9000000150,Celik Traders,Ahmedabad,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 151,,,Bulk test lead #151 for Eden Park
+2026-06-12 09:37:00,Rohan Iyer,rohan.iyer151@example.com,91,9000000151,,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 152,,,Bulk test lead #152 for Eden Park
+2026-06-13 10:44:00,Krishna Shah,krishna.shah152@example.com,91,9000000152,Tech Solutions,Rajkot,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 153,,,Bulk test lead #153 for Meridian Tower
+2026-06-14 11:51:00,Aadhya Deshmukh,aadhya.deshmukh153@example.com,91,9000000153,Quiet Co,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 154,,,Bulk test lead #154 for Meridian Tower
+2026-06-15 12:58:00,Krishna Reddy,,91,9000000154,Quiet Co,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 155,,,Bulk test lead #155 for Eden Park
+2026-06-16 13:05:00,Dhruv Rao,dhruv.rao155@example.com,91,9000000155,,Vadodara,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 156,,,Bulk test lead #156 for Sarjapur Plots
+2026-06-17 14:12:00,Vihaan Oza,vihaan.oza156@example.com,,,,Pune,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 157,,,Bulk test lead #157 for Varah Swamy
+2026-06-18 15:19:00,Meera Patel,meera.patel157@example.com,91,9000000157,GrowEasy,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 158,,,Bulk test lead #158 for Varah Swamy
+2026-06-19 16:26:00,Sara Kulkarni,sara.kulkarni158@example.com,91,9000000158,Quiet Co,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 159,,,Bulk test lead #159 for Sarjapur Plots
+2026-06-20 17:33:00,Neha Reddy,neha.reddy159@example.com,91,9000000159,Sharma Textiles,Chennai,Tamil Nadu,India,test@gmail.com,,Auto-generated test row 160,,,Bulk test lead #160 for Unknown Campaign X
+2026-06-21 08:40:00,Kiara Deshmukh,kiara.deshmukh160@example.com,91,9000000160,Celik Traders,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 161,,,Bulk test lead #161 for Sarjapur Plots
+2026-06-22 09:47:00,Pooja Kapoor,,,,Sharma Textiles,Vadodara,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 162,,,Bulk test lead #162 for Meridian Tower
+2026-06-23 10:54:00,Krishna Kulkarni,krishna.kulkarni162@example.com,91,9000000162,GrowEasy,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 163,,,Bulk test lead #163 for Unknown Campaign X
+2026-06-24 11:01:00,Vivaan Shah,vivaan.shah163@example.com,91,9000000163,Dup Corp,Surat,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 164,,,Bulk test lead #164 for Varah Swamy
+2026-06-25 12:08:00,Reyansh Kulkarni,reyansh.kulkarni164@example.com,91,9000000164,,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 165,,,Bulk test lead #165 for Meridian Tower
+2026-06-26 13:15:00,Kiara Malhotra,,91,9000000165,Multi Corp,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 166,,,Bulk test lead #166 for Meridian Tower
+2026-06-27 14:22:00,Kavya Shah,kavya.shah166@example.com,91,9000000166,Freelancer,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 167,,,Bulk test lead #167 for Varah Swamy
+2026-06-28 15:29:00,Karan Bhatt,karan.bhatt167@example.com,91,9000000167,GrowEasy,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 168,,,Bulk test lead #168 for Meridian Tower
+2026-06-01 16:36:00,Ananya Rao,ananya.rao168@example.com,91,9000000168,Tech Solutions,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 169,,,Bulk test lead #169 for Unknown Campaign X
+2026-06-02 17:43:00,Meera Sharma,meera.sharma169@example.com,,,Quiet Co,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 170,,,Bulk test lead #170 for Meridian Tower
+2026-06-03 08:50:00,Ayaan Trivedi,ayaan.trivedi170@example.com,91,9000000170,Celik Traders,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 171,,,Bulk test lead #171 for Sarjapur Plots
+2026-06-04 09:57:00,Sneha Verma,sneha.verma171@example.com,91,9000000171,Sharma Textiles,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 172,,,Bulk test lead #172 for Eden Park
+2026-06-05 10:04:00,Dhruv Reddy,dhruv.reddy172@example.com,91,9000000172,Quiet Co,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 173,,,Bulk test lead #173 for Meridian Tower
+2026-06-06 11:11:00,Rohan Bansal,rohan.bansal173@example.com,91,9000000173,Startup Inc,Pune,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 174,,,Bulk test lead #174 for Unknown Campaign X
+2026-06-07 12:18:00,Aarav Oza,aarav.oza174@example.com,91,9000000174,Tech Solutions,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 175,,,Bulk test lead #175 for Meridian Tower
+2026-06-08 13:25:00,Anika Mehta,anika.mehta175@example.com,91,9000000175,Quiet Co,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 176,,,Bulk test lead #176 for Unknown Campaign X
+2026-06-09 14:32:00,Neha Rao,,91,9000000176,Quiet Co,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 177,,,Bulk test lead #177 for Eden Park
+2026-06-10 15:39:00,Anika Oza,anika.oza177@example.com,91,9000000177,Freelancer,Bangalore,Karnataka,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 178,,,Bulk test lead #178 for Unknown Campaign X
+2026-06-11 16:46:00,Riya Patel,riya.patel178@example.com,91,9000000178,Sharma Textiles,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 179,,,Bulk test lead #179 for Varah Swamy
+2026-06-12 17:53:00,Dhruv Trivedi,dhruv.trivedi179@example.com,91,9000000179,GrowEasy,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 180,,,Bulk test lead #180 for Varah Swamy
+2026-06-13 08:00:00,Meera Kulkarni,meera.kulkarni180@example.com,91,9000000180,,Vadodara,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 181,,,Bulk test lead #181 for Eden Park
+2026-06-14 09:07:00,Anika Oza,anika.oza181@example.com,91,9000000181,Multi Corp,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 182,,,Bulk test lead #182 for Unknown Campaign X
+2026-06-15 10:14:00,Sneha Oza,sneha.oza182@example.com,,,Quiet Co,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 183,,,Bulk test lead #183 for Eden Park
+2026-06-16 11:21:00,Neha Nair,neha.nair183@example.com,91,9000000183,Freelancer,Vadodara,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 184,,,Bulk test lead #184 for Sarjapur Plots
+2026-06-17 12:28:00,Vivaan Kapoor,,,,Freelancer,Surat,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 185,,,Bulk test lead #185 for Eden Park
+2026-06-18 13:35:00,Kiara Verma,kiara.verma185@example.com,91,9000000185,Dup Corp,Bangalore,Karnataka,India,test@gmail.com,,Auto-generated test row 186,,,Bulk test lead #186 for Varah Swamy
+2026-06-19 14:42:00,Kavya Mehta,kavya.mehta186@example.com,91,9000000186,Tech Solutions,Surat,Gujarat,India,test@gmail.com,,Auto-generated test row 187,,,Bulk test lead #187 for Sarjapur Plots
+2026-06-20 15:49:00,Aarav Patel,,91,9000000187,,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 188,,,Bulk test lead #188 for Meridian Tower
+2026-06-21 16:56:00,Kiara Rao,kiara.rao188@example.com,91,9000000188,Celik Traders,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 189,,,Bulk test lead #189 for Meridian Tower
+2026-06-22 17:03:00,Kavya Kapoor,kavya.kapoor189@example.com,91,9000000189,Freelancer,Rajkot,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 190,,,Bulk test lead #190 for Sarjapur Plots
+2026-06-23 08:10:00,Kavya Oza,kavya.oza190@example.com,91,9000000190,Celik Traders,Ahmedabad,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 191,,,Bulk test lead #191 for Eden Park
+2026-06-24 09:17:00,Rohan Reddy,rohan.reddy191@example.com,91,9000000191,Tech Solutions,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 192,,,Bulk test lead #192 for Meridian Tower
+2026-06-25 10:24:00,Sneha Mehta,sneha.mehta192@example.com,91,9000000192,Startup Inc,Surat,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 193,,,Bulk test lead #193 for Meridian Tower
+2026-06-26 11:31:00,Vivaan Kapoor,vivaan.kapoor193@example.com,91,9000000193,Sharma Textiles,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 194,,,Bulk test lead #194 for Varah Swamy
+2026-06-27 12:38:00,Aadhya Patel,aadhya.patel194@example.com,91,9000000194,Dup Corp,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 195,,,Bulk test lead #195 for Unknown Campaign X
+2026-06-28 13:45:00,Karan Shah,karan.shah195@example.com,,,Startup Inc,Bangalore,Karnataka,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 196,,,Bulk test lead #196 for Unknown Campaign X
+2026-06-01 14:52:00,Kavya Bhatt,kavya.bhatt196@example.com,91,9000000196,,Vadodara,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 197,,,Bulk test lead #197 for Sarjapur Plots
+2026-06-02 15:59:00,Dhruv Kulkarni,dhruv.kulkarni197@example.com,91,9000000197,Enterprise Corp,Bangalore,Karnataka,India,test@gmail.com,SALE_DONE,Auto-generated test row 198,,,Bulk test lead #198 for Varah Swamy
+2026-06-03 16:06:00,Anika Rao,,91,9000000198,Quiet Co,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 199,,,Bulk test lead #199 for Unknown Campaign X
+2026-06-04 17:13:00,Reyansh Gupta,reyansh.gupta199@example.com,91,9000000199,Multi Corp,Surat,Gujarat,India,test@gmail.com,,Auto-generated test row 200,,,Bulk test lead #200 for Varah Swamy
+2026-06-05 08:20:00,Rohan Joshi,rohan.joshi200@example.com,91,9000000200,Quiet Co,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 201,,,Bulk test lead #201 for Eden Park
+2026-06-06 09:27:00,Myra Solanki,myra.solanki201@example.com,91,9000000201,Enterprise Corp,Mumbai,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 202,,,Bulk test lead #202 for Unknown Campaign X
+2026-06-07 10:34:00,Diya Kulkarni,diya.kulkarni202@example.com,91,9000000202,Sharma Textiles,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 203,,,Bulk test lead #203 for Sarjapur Plots
+2026-06-08 11:41:00,Ishaan Sharma,ishaan.sharma203@example.com,91,9000000203,,Vadodara,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 204,,,Bulk test lead #204 for Unknown Campaign X
+2026-06-09 12:48:00,Pooja Solanki,pooja.solanki204@example.com,91,9000000204,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,,Auto-generated test row 205,,,Bulk test lead #205 for Varah Swamy
+2026-06-10 13:55:00,Krishna Iyer,krishna.iyer205@example.com,91,9000000205,Sharma Textiles,Vadodara,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 206,,,Bulk test lead #206 for Meridian Tower
+2026-06-11 14:02:00,Aarohi Verma,aarohi.verma206@example.com,91,9000000206,Quiet Co,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 207,,,Bulk test lead #207 for Unknown Campaign X
+2026-06-12 15:09:00,Diya Patel,,,,Sharma Textiles,Mumbai,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 208,,,Bulk test lead #208 for Sarjapur Plots
+2026-06-13 16:16:00,Reyansh Iyer,reyansh.iyer208@example.com,,,Dup Corp,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 209,,,Bulk test lead #209 for Unknown Campaign X
+2026-06-14 17:23:00,Riya Rao,,91,9000000209,Sharma Textiles,Bangalore,Karnataka,India,test@gmail.com,SALE_DONE,Auto-generated test row 210,,,Bulk test lead #210 for Varah Swamy
+2026-06-15 08:30:00,Pooja Kapoor,pooja.kapoor210@example.com,91,9000000210,Quiet Co,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 211,,,Bulk test lead #211 for Eden Park
+2026-06-16 09:37:00,Sneha Nair,sneha.nair211@example.com,91,9000000211,Dup Corp,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 212,,,Bulk test lead #212 for Meridian Tower
+2026-06-17 10:44:00,Arjun Bhatt,arjun.bhatt212@example.com,91,9000000212,Sharma Textiles,Ahmedabad,Gujarat,India,test@gmail.com,,Auto-generated test row 213,,,Bulk test lead #213 for Meridian Tower
+2026-06-18 11:51:00,Anika Malhotra,anika.malhotra213@example.com,91,9000000213,Celik Traders,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 214,,,Bulk test lead #214 for Varah Swamy
+2026-06-19 12:58:00,Vihaan Nair,vihaan.nair214@example.com,91,9000000214,GrowEasy,Surat,Gujarat,India,test@gmail.com,,Auto-generated test row 215,,,Bulk test lead #215 for Unknown Campaign X
+2026-06-20 13:05:00,Ananya Bansal,ananya.bansal215@example.com,91,9000000215,,Pune,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 216,,,Bulk test lead #216 for Sarjapur Plots
+2026-06-21 14:12:00,Dhruv Reddy,dhruv.reddy216@example.com,91,9000000216,Tech Solutions,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 217,,,Bulk test lead #217 for Meridian Tower
+2026-06-22 15:19:00,Vivaan Reddy,vivaan.reddy217@example.com,91,9000000217,Tech Solutions,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 218,,,Bulk test lead #218 for Eden Park
+2026-06-23 16:26:00,Aarohi Oza,aarohi.oza218@example.com,91,9000000218,Freelancer,Bangalore,Karnataka,India,test@gmail.com,SALE_DONE,Auto-generated test row 219,,,Bulk test lead #219 for Varah Swamy
+2026-06-24 17:33:00,Karan Oza,karan.oza219@example.com,91,9000000219,Celik Traders,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 220,,,Bulk test lead #220 for Sarjapur Plots
+2026-06-25 08:40:00,Rohan Mehta,,91,9000000220,Celik Traders,Surat,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 221,,,Bulk test lead #221 for Varah Swamy
+2026-06-26 09:47:00,Vivaan Malhotra,vivaan.malhotra221@example.com,,,Quiet Co,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 222,,,Bulk test lead #222 for Eden Park
+2026-06-27 10:54:00,Kavya Malhotra,kavya.malhotra222@example.com,91,9000000222,,Mumbai,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 223,,,Bulk test lead #223 for Unknown Campaign X
+2026-06-28 11:01:00,Aarohi Malhotra,aarohi.malhotra223@example.com,91,9000000223,Freelancer,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 224,,,Bulk test lead #224 for Eden Park
+2026-06-01 12:08:00,Vihaan Deshmukh,vihaan.deshmukh224@example.com,91,9000000224,,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 225,,,Bulk test lead #225 for Unknown Campaign X
+2026-06-02 13:15:00,Aarav Verma,aarav.verma225@example.com,91,9000000225,Enterprise Corp,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 226,,,Bulk test lead #226 for Unknown Campaign X
+2026-06-03 14:22:00,Ayaan Gupta,ayaan.gupta226@example.com,91,9000000226,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,,Auto-generated test row 227,,,Bulk test lead #227 for Eden Park
+2026-06-04 15:29:00,Meera Nair,meera.nair227@example.com,91,9000000227,Startup Inc,Hyderabad,Telangana,India,test@gmail.com,,Auto-generated test row 228,,,Bulk test lead #228 for Meridian Tower
+2026-06-05 16:36:00,Ishaan Patel,ishaan.patel228@example.com,91,9000000228,Dup Corp,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 229,,,Bulk test lead #229 for Eden Park
+2026-06-06 17:43:00,Vihaan Sharma,vihaan.sharma229@example.com,91,9000000229,GrowEasy,Bangalore,Karnataka,India,test@gmail.com,BAD_LEAD,Auto-generated test row 230,,,Bulk test lead #230 for Eden Park
+2026-06-07 08:50:00,Navya Kapoor,,,,Startup Inc,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 231,,,Bulk test lead #231 for Meridian Tower
+2026-06-08 09:57:00,Arjun Joshi,,91,9000000231,Tech Solutions,Rajkot,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 232,,,Bulk test lead #232 for Sarjapur Plots
+2026-06-09 10:04:00,Anika Malhotra,anika.malhotra232@example.com,91,9000000232,Celik Traders,Rajkot,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 233,,,Bulk test lead #233 for Sarjapur Plots
+2026-06-10 11:11:00,Riya Nair,riya.nair233@example.com,91,9000000233,GrowEasy,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 234,,,Bulk test lead #234 for Varah Swamy
+2026-06-11 12:18:00,Anika Sharma,anika.sharma234@example.com,,,Quiet Co,Ahmedabad,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 235,,,Bulk test lead #235 for Sarjapur Plots
+2026-06-12 13:25:00,Karan Mehta,karan.mehta235@example.com,91,9000000235,Quiet Co,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 236,,,Bulk test lead #236 for Meridian Tower
+2026-06-13 14:32:00,Ananya Bansal,ananya.bansal236@example.com,91,9000000236,Tech Solutions,Bangalore,Karnataka,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 237,,,Bulk test lead #237 for Varah Swamy
+2026-06-14 15:39:00,Sara Kulkarni,sara.kulkarni237@example.com,91,9000000237,Multi Corp,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 238,,,Bulk test lead #238 for Unknown Campaign X
+2026-06-15 16:46:00,Riya Reddy,riya.reddy238@example.com,91,9000000238,Dup Corp,Surat,Gujarat,India,test@gmail.com,,Auto-generated test row 239,,,Bulk test lead #239 for Sarjapur Plots
+2026-06-16 17:53:00,Vihaan Mehta,vihaan.mehta239@example.com,91,9000000239,Enterprise Corp,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 240,,,Bulk test lead #240 for Sarjapur Plots
+2026-06-17 08:00:00,Aarohi Nair,aarohi.nair240@example.com,91,9000000240,Multi Corp,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 241,,,Bulk test lead #241 for Sarjapur Plots
+2026-06-18 09:07:00,Aadhya Mehta,aadhya.mehta241@example.com,91,9000000241,Freelancer,Hyderabad,Telangana,India,test@gmail.com,BAD_LEAD,Auto-generated test row 242,,,Bulk test lead #242 for Varah Swamy
+2026-06-19 10:14:00,Diya Patel,,91,9000000242,Tech Solutions,Surat,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 243,,,Bulk test lead #243 for Meridian Tower
+2026-06-20 11:21:00,Aditya Joshi,aditya.joshi243@example.com,91,9000000243,Multi Corp,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 244,,,Bulk test lead #244 for Unknown Campaign X
+2026-06-21 12:28:00,Vivaan Kulkarni,vivaan.kulkarni244@example.com,91,9000000244,Dup Corp,Rajkot,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 245,,,Bulk test lead #245 for Meridian Tower
+2026-06-22 13:35:00,Aadhya Malhotra,aadhya.malhotra245@example.com,91,9000000245,GrowEasy,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 246,,,Bulk test lead #246 for Unknown Campaign X
+2026-06-23 14:42:00,Kabir Malhotra,kabir.malhotra246@example.com,91,9000000246,Celik Traders,Mumbai,Maharashtra,India,test@gmail.com,,Auto-generated test row 247,,,Bulk test lead #247 for Eden Park
+2026-06-24 15:49:00,Arjun Solanki,arjun.solanki247@example.com,,,Tech Solutions,Pune,Maharashtra,India,test@gmail.com,BAD_LEAD,Auto-generated test row 248,,,Bulk test lead #248 for Unknown Campaign X
+2026-06-25 16:56:00,Diya Mehta,diya.mehta248@example.com,91,9000000248,Celik Traders,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 249,,,Bulk test lead #249 for Sarjapur Plots
+2026-06-26 17:03:00,Kavya Oza,kavya.oza249@example.com,91,9000000249,Celik Traders,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 250,,,Bulk test lead #250 for Meridian Tower
+2026-06-27 08:10:00,Sara Rao,sara.rao250@example.com,91,9000000250,Startup Inc,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 251,,,Bulk test lead #251 for Varah Swamy
+2026-06-28 09:17:00,Dhruv Kapoor,dhruv.kapoor251@example.com,91,9000000251,GrowEasy,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 252,,,Bulk test lead #252 for Eden Park
+2026-06-01 10:24:00,Navya Bhatt,navya.bhatt252@example.com,91,9000000252,Startup Inc,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 253,,,Bulk test lead #253 for Meridian Tower
+2026-06-02 11:31:00,Pooja Trivedi,,,,Freelancer,Pune,Maharashtra,India,test@gmail.com,SALE_DONE,Auto-generated test row 254,,,Bulk test lead #254 for Sarjapur Plots
+2026-06-03 12:38:00,Ananya Shah,ananya.shah254@example.com,91,9000000254,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,BAD_LEAD,Auto-generated test row 255,,,Bulk test lead #255 for Unknown Campaign X
+2026-06-04 13:45:00,Sara Gupta,sara.gupta255@example.com,91,9000000255,Startup Inc,Ahmedabad,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 256,,,Bulk test lead #256 for Unknown Campaign X
+2026-06-05 14:52:00,Vivaan Gupta,vivaan.gupta256@example.com,91,9000000256,Quiet Co,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 257,,,Bulk test lead #257 for Sarjapur Plots
+2026-06-06 15:59:00,Sara Deshmukh,sara.deshmukh257@example.com,91,9000000257,Sharma Textiles,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 258,,,Bulk test lead #258 for Unknown Campaign X
+2026-06-07 16:06:00,Vihaan Malhotra,vihaan.malhotra258@example.com,91,9000000258,Tech Solutions,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 259,,,Bulk test lead #259 for Unknown Campaign X
+2026-06-08 17:13:00,Kiara Trivedi,kiara.trivedi259@example.com,91,9000000259,GrowEasy,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 260,,,Bulk test lead #260 for Sarjapur Plots
+2026-06-09 08:20:00,Sara Verma,sara.verma260@example.com,,,Enterprise Corp,Ahmedabad,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 261,,,Bulk test lead #261 for Eden Park
+2026-06-10 09:27:00,Sneha Patel,sneha.patel261@example.com,91,9000000261,Sharma Textiles,Delhi,Delhi,India,test@gmail.com,BAD_LEAD,Auto-generated test row 262,,,Bulk test lead #262 for Meridian Tower
+2026-06-11 10:34:00,Aarav Solanki,aarav.solanki262@example.com,91,9000000262,Startup Inc,Chennai,Tamil Nadu,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 263,,,Bulk test lead #263 for Sarjapur Plots
+2026-06-12 11:41:00,Saanvi Nair,saanvi.nair263@example.com,91,9000000263,Dup Corp,Rajkot,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 264,,,Bulk test lead #264 for Meridian Tower
+2026-06-13 12:48:00,Myra Verma,,91,9000000264,GrowEasy,Chennai,Tamil Nadu,India,test@gmail.com,SALE_DONE,Auto-generated test row 265,,,Bulk test lead #265 for Meridian Tower
+2026-06-14 13:55:00,Kavya Kapoor,kavya.kapoor265@example.com,91,9000000265,Freelancer,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 266,,,Bulk test lead #266 for Sarjapur Plots
+2026-06-15 14:02:00,Neha Joshi,neha.joshi266@example.com,91,9000000266,Tech Solutions,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 267,,,Bulk test lead #267 for Meridian Tower
+2026-06-16 15:09:00,Ananya Shah,ananya.shah267@example.com,91,9000000267,Quiet Co,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 268,,,Bulk test lead #268 for Meridian Tower
+2026-06-17 16:16:00,Aadhya Mehta,aadhya.mehta268@example.com,91,9000000268,Freelancer,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 269,,,Bulk test lead #269 for Sarjapur Plots
+2026-06-18 17:23:00,Riya Gupta,riya.gupta269@example.com,91,9000000269,Sharma Textiles,Chennai,Tamil Nadu,India,test@gmail.com,BAD_LEAD,Auto-generated test row 270,,,Bulk test lead #270 for Eden Park
+2026-06-19 08:30:00,Ananya Shah,ananya.shah270@example.com,91,9000000270,Dup Corp,Mumbai,Maharashtra,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 271,,,Bulk test lead #271 for Unknown Campaign X
+2026-06-20 09:37:00,Riya Iyer,riya.iyer271@example.com,91,9000000271,Multi Corp,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 272,,,Bulk test lead #272 for Eden Park
+2026-06-21 10:44:00,Vihaan Patel,vihaan.patel272@example.com,91,9000000272,Enterprise Corp,Delhi,Delhi,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 273,,,Bulk test lead #273 for Unknown Campaign X
+2026-06-22 11:51:00,Arjun Gupta,arjun.gupta273@example.com,,,,Bangalore,Karnataka,India,test@gmail.com,SALE_DONE,Auto-generated test row 274,,,Bulk test lead #274 for Sarjapur Plots
+2026-06-23 12:58:00,Sneha Kulkarni,sneha.kulkarni274@example.com,91,9000000274,Quiet Co,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 275,,,Bulk test lead #275 for Unknown Campaign X
+2026-06-24 13:05:00,Ananya Kapoor,,91,9000000275,Quiet Co,Bangalore,Karnataka,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 276,,,Bulk test lead #276 for Sarjapur Plots
+2026-06-25 14:12:00,Anika Reddy,,,,Celik Traders,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 277,,,Bulk test lead #277 for Varah Swamy
+2026-06-26 15:19:00,Riya Gupta,riya.gupta277@example.com,91,9000000277,Quiet Co,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 278,,,Bulk test lead #278 for Meridian Tower
+2026-06-27 16:26:00,Vivaan Malhotra,vivaan.malhotra278@example.com,91,9000000278,Tech Solutions,Delhi,Delhi,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 279,,,Bulk test lead #279 for Unknown Campaign X
+2026-06-28 17:33:00,Sara Trivedi,sara.trivedi279@example.com,91,9000000279,Quiet Co,Chennai,Tamil Nadu,India,test@gmail.com,,Auto-generated test row 280,,,Bulk test lead #280 for Unknown Campaign X
+2026-06-01 08:40:00,Arjun Verma,arjun.verma280@example.com,91,9000000280,Celik Traders,Surat,Gujarat,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 281,,,Bulk test lead #281 for Varah Swamy
+2026-06-02 09:47:00,Sara Solanki,sara.solanki281@example.com,91,9000000281,Startup Inc,Rajkot,Gujarat,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 282,,,Bulk test lead #282 for Sarjapur Plots
+2026-06-03 10:54:00,Vihaan Kapoor,vihaan.kapoor282@example.com,91,9000000282,Dup Corp,Mumbai,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 283,,,Bulk test lead #283 for Meridian Tower
+2026-06-04 11:01:00,Krishna Deshmukh,krishna.deshmukh283@example.com,91,9000000283,Dup Corp,Surat,Gujarat,India,test@gmail.com,,Auto-generated test row 284,,,Bulk test lead #284 for Unknown Campaign X
+2026-06-05 12:08:00,Reyansh Malhotra,reyansh.malhotra284@example.com,91,9000000284,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 285,,,Bulk test lead #285 for Sarjapur Plots
+2026-06-06 13:15:00,Sneha Kapoor,sneha.kapoor285@example.com,91,9000000285,GrowEasy,Vadodara,Gujarat,India,test@gmail.com,BAD_LEAD,Auto-generated test row 286,,,Bulk test lead #286 for Meridian Tower
+2026-06-07 14:22:00,Ananya Mehta,,91,9000000286,,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 287,,,Bulk test lead #287 for Varah Swamy
+2026-06-08 15:29:00,Ishaan Bansal,ishaan.bansal287@example.com,91,9000000287,Multi Corp,Bangalore,Karnataka,India,test@gmail.com,GOOD_LEAD_FOLLOW_UP,Auto-generated test row 288,,,Bulk test lead #288 for Unknown Campaign X
+2026-06-09 16:36:00,Karan Patel,karan.patel288@example.com,91,9000000288,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,SALE_DONE,Auto-generated test row 289,,,Bulk test lead #289 for Eden Park
+2026-06-10 17:43:00,Sara Gupta,sara.gupta289@example.com,91,9000000289,Dup Corp,Delhi,Delhi,India,test@gmail.com,SALE_DONE,Auto-generated test row 290,,,Bulk test lead #290 for Varah Swamy
+2026-06-11 08:50:00,Meera Patel,meera.patel290@example.com,91,9000000290,Tech Solutions,Rajkot,Gujarat,India,test@gmail.com,SALE_DONE,Auto-generated test row 291,,,Bulk test lead #291 for Unknown Campaign X
+2026-06-12 09:57:00,Diya Sharma,diya.sharma291@example.com,91,9000000291,Sharma Textiles,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 292,,,Bulk test lead #292 for Eden Park
+2026-06-13 10:04:00,Ananya Solanki,ananya.solanki292@example.com,91,9000000292,Enterprise Corp,Pune,Maharashtra,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 293,,,Bulk test lead #293 for Eden Park
+2026-06-14 11:11:00,Aditya Reddy,aditya.reddy293@example.com,91,9000000293,Dup Corp,Mumbai,Maharashtra,India,test@gmail.com,,Auto-generated test row 294,,,Bulk test lead #294 for Unknown Campaign X
+2026-06-15 12:18:00,Vivaan Kapoor,vivaan.kapoor294@example.com,91,9000000294,Startup Inc,Vadodara,Gujarat,India,test@gmail.com,,Auto-generated test row 295,,,Bulk test lead #295 for Sarjapur Plots
+2026-06-16 13:25:00,Arjun Shah,arjun.shah295@example.com,91,9000000295,Celik Traders,Bangalore,Karnataka,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 296,,,Bulk test lead #296 for Sarjapur Plots
+2026-06-17 14:32:00,Vivaan Joshi,vivaan.joshi296@example.com,91,9000000296,,Hyderabad,Telangana,India,test@gmail.com,DID_NOT_CONNECT,Auto-generated test row 297,,,Bulk test lead #297 for Sarjapur Plots
+2026-06-18 15:39:00,Sara Reddy,,91,9000000297,Enterprise Corp,Surat,Gujarat,India,test@gmail.com,,Auto-generated test row 298,,,Bulk test lead #298 for Eden Park
+2026-06-19 16:46:00,Kabir Solanki,kabir.solanki298@example.com,91,9000000298,Multi Corp,Pune,Maharashtra,India,test@gmail.com,,Auto-generated test row 299,,,Bulk test lead #299 for Sarjapur Plots
+2026-06-20 17:53:00,Anika Reddy,,,,Dup Corp,Chennai,Tamil Nadu,India,test@gmail.com,,Auto-generated test row 300,,,Bulk test lead #300 for Sarjapur Plots
